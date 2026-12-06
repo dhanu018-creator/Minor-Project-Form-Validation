@@ -1,0 +1,79 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page design */
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #394867);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Form container */
+.form-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #243b55;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-container p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 22px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-top: 14px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input fields */
+.form-control {
+    height: 45px;
+    border-radius: 8px;
+}
+
+/* Error messages */
+small {
+    display: block;
+    color: red;
+    margin-top: 4px;
+    font-size: 12px;
+}
+
+/* Submit button */
+button {
+    height: 48px;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+}
+
+/* Success message */
+#successMessage {
+    color: green;
+    font-weight: bold;
+    margin-top: 15px;
+    text-align: center;
+}
